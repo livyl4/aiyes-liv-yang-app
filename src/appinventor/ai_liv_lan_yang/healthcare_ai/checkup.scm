@@ -1,0 +1,4 @@
+#|
+$JSON
+{"authURL":["ai2.appinventor.mit.edu"],"YaVersion":"233","Source":"Form","Properties":{"$Name":"checkup","$Type":"Form","$Version":"31","ActionBar":"True","AlignHorizontal":"3","AppName":"healthcare_ai","Title":"checkup","Uuid":"0","$Components":[{"$Name":"Label1","$Type":"Label","$Version":"5","FontBold":"True","FontSize":"40","Text":"NeuraCare","Uuid":"-88220367"},{"$Name":"TextBox1","$Type":"TextBox","$Version":"14","Height":"-1085","Width":"-1100","Hint":"Generating your results...","MultiLine":"True","Uuid":"-1152364048"},{"$Name":"home","$Type":"Button","$Version":"7","BackgroundColor":"&HFFCCCCCC","FontSize":"14","Width":"-1050","Text":"Home","Uuid":"-412255007"},{"$Name":"TinyDB1","$Type":"TinyDB","$Version":"3","Uuid":"1416732597"}]}}
+|#
